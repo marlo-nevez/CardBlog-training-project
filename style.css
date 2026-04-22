@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap");
+:root {
+  --Yellow: hsl(47, 88%, 63%);
+
+  --White: hsl(0, 0%, 100%);
+  --Gray-500: hsl(0, 0%, 42%);
+  --Gray-950: hsl(0, 0%, 7%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Figtree", sans-serif;
+}
+body {
+  background-color: var(--Yellow);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+  min-height: 100vh;
+}
+.Card {
+  background-color: var(--White);
+  
+  width: 100%;
+  max-width: 300px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px solid black;
+  box-shadow: 10px 10px 0px black;
+}
+.img1 {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+button {
+  background-color: var(--Yellow);
+  color: black;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  padding: 6px 12px;
+  margin: 15px 0 12px 0;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: black;
+  color: var(--White);
+  transform: translateY(-3px);
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+.description{
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: 1.0s ;
+}
+.description.show{
+  max-height: 500px;
+  opacity: 1;
+}
+.Published {
+  font-size: 14px;
+  font-weight: 600;
+  color: black;
+}
+h1 {
+  font-size: 22px;
+  margin: 12px 0 12px 0;
+}
+h1:hover {
+  transition: 0.3s;
+  cursor: pointer;
+  color: var(--Yellow);
+}
+p {
+  font-size: 15px;
+  color: var(--Gray-500);
+}
+.Profile-info {
+  display: flex;
+  align-items: center;
+  margin: 20px 0 10px 0;
+}
+.imgPerfil {
+  width: 30px;
+  padding-right: 10px;
+}
+.PerfilName {
+  font-weight: bold;
+  color: black;
+}
